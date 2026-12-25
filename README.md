@@ -20,7 +20,7 @@ Claude'dan şu konularda yardım aldım:
 
 - Proje planı ve klasör yapısı
 - Gezinme iskeleti `AnaGezinme.js`, `App.js`
-- Karşılama ekranı ve sabitlerin örnek kodu
+- `Buton` bileşeni, Karşılama ekranı ve sabitlerin kodu
 - Renk paleti, kurt logosu ve Figma'da Karşılama ekranının çizimi
 - Yazdığım kodun kontrolü ve hataların bulunması
 - Bu README dosyasının hazırlanması
