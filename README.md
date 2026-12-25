@@ -4,7 +4,7 @@ DOT311 Mobil Uygulama Geliştirme I final projesi. Oyuncunun karakterleri incele
 
 - **Ad Soyad:** Mustafa Tesbi
 - **Öğrenci No:** ..........101
-- **Figma:** (eklenecek)
+- **Figma:** [Kahraman Takım Kurucu](https://www.figma.com/design/Y3elujgo8V1vd3tVzVskRV/Kahraman-Tak%C4%B1m-Kurucu)
 
 ## Kişisel Kural
 
@@ -20,8 +20,9 @@ Claude'dan şu konularda yardım aldım:
 
 - Proje planı ve klasör yapısı
 - Gezinme iskeleti `AnaGezinme.js`, `App.js`
+- Karşılama ekranı ve sabitlerin örnek kodu
+- Renk paleti, kurt logosu ve Figma'da Karşılama ekranının çizimi
 - Yazdığım kodun kontrolü ve hataların bulunması
-- Web paketlerinin kurulması ve uygulamanın tarayıcıda test edilmesi
 - Bu README dosyasının hazırlanması
 
 ## Çalıştırma
